@@ -2,6 +2,10 @@ Flow Extraction allows a user to extract flows for one or more specified Checkpo
 
 For the script to work properly, a list of constraints need to be followed strictly.
 
+## Running the script
+
+Execute the ```main.py``` file in the corresponding project folder for the task that you want to run.
+
 ## Constraints
 
 - You should provide the exact object name that you want to query
